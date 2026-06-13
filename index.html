@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header -->
+    <div class="header">
+        <h1>AI Resume Analyzer</h1>
+        <button id="modeBtn"> Change Mode </button>
+    </div>
+    <!-- main -->
+    <div class="container">
+        <!-- left side boxes for inputby user -->
+        <div class="left">
+            <!-- resume upload sectionby user -->
+            <div class="card">
+                <h2>Upload Resume</h2>
+                <input type="file" id="resume" accept=".pdf">
+            </div>
+            <!-- role -->
+            <div class="card">
+                <h2>Select Job Role</h2>
+                <select id="role">
+                    <option>Select</option>
+                    <option>Frontend Developer</option>
+                    <option>Full Stack Developer</option>
+                    <option>Backend Developer</option>
+                    <option>Java Developer</option>
+                    <option>HR Executive</option>
+                    <option>Sales Executive</option>
+                </select>
+            </div>
+            <!-- button -->
+            <button id="analyzeBtn">
+                Analyze Resume
+            </button>
+        </div>
+        <!-- right side for user to preview  -->
+        <div class="preview-box">
+            <h2>Resume Preview</h2>
+            <iframe id="pdfPreview"></iframe>
+        </div>
+    </div>
+    <!-- result -->
+    <h2 class="result-title">
+        Resume Analysis Result
+    </h2>
+    <!-- result container-->
+    <div class="result-container">
+        <!-- ats -->
+        <div class="box">
+            <h3>ATS Score</h3>
+            <p id="ats"></p>
+        </div>
+        <!-- rating -->
+        <div class="box">
+            <h3>Resume Rating</h3>
+            <p id="rating"></p>
+        </div>
+        <!-- matched -->
+        <div class="box">
+            <h3>Matched Skills</h3>
+            <ul id="matchedSkills"></ul>
+        </div>
+        <!-- missing -->
+        <div class="box">
+            <h3>Missing Skills</h3>
+            <ul id="missingSkills"></ul>
+        </div>
+        <!-- improvements -->
+        <div class="box">
+            <h3>Improvements</h3>
+            <ul id="improvements"></ul>
+        </div>
+        <!-- suggesstion -->
+        <div class="box">
+            <h3>Professional Suggestion</h3>
+            <p id="suggestion"></p>
+        </div>
+    </div>
+    <!-- report -->
+    <div class="report-box">
+        <h2>Professional Resume Report</h2>
+        <p id="report"></p>
+        <button id="downloadBtn"> Download Report </button>
+    </div>
+    <!--reset button-->
+    <a href="login.html">
+        <button id="reset">Reset</button>
+    </a>
+    <!-- pdf js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
